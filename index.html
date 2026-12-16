@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div id="search">
+      <input type="text" id="search-input" placeholder="Search for a city..." />
+      <button id="search-button">Search</button>
+    </div>
+    <div id="body">
+      <div id="left">
+        <div id="today">
+          <div id="title">
+            <h1 id="city">HANOI</h1>
+            <p>...</p>
+          </div>
+          <div id="today-info">
+            <div id="today-left">
+              <p id="today-date"><strong>Day,</strong> Date</p>
+              <img
+                src="image-broken.svg"
+                class="weather-icon"
+                id="today-icon"
+              />
+              <h1 id="temperature">Temperature</h1>
+              <p id="weather-condition">Weather Condition</p>
+            </div>
+            <div id="today-right">
+              <div class="today-description">
+                <p><strong>UV Index:</strong></p>
+                <p id="uv-index">0</p>
+              </div>
+              <div class="today-description">
+                <p><strong>Cloudiness:</strong></p>
+                <p id="cloudiness">0%</p>
+              </div>
+              <div class="today-description">
+                <p><strong>Humidity:</strong></p>
+                <p id="humidity">0%</p>
+              </div>
+              <div class="today-description">
+                <p><strong>Wind Speed:</strong></p>
+                <p id="wind-speed">0 km/h</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="right">
+        <div id="hourly"></div>
+        <div id="future-forecast">
+          <div class="future-day" id="tmr">
+            <div class="forecast-day" id="fd-tmr">
+              <img
+                src="image-broken.svg"
+                id="weather-icon-tmr"
+                class="weather-icon"
+              />
+              <p><strong>Tomorrow</strong></p>
+              <p>Date</p>
+            </div>
+            <div class="forecast-info" id="fi-tmr">
+              <div class="fi-temp">
+                <p><strong>Temperature</strong></p>
+                <p class="max-temp" id="max-temp-tmr">Max: 0°C</p>
+                <p class="min-temp" id="min-temp-tmr">Min: 0°C</p>
+              </div>
+              <div class="fi-rain">
+                <p><strong>Rain</strong></p>
+                <p class="rain-chance" id="rain-chance-tmr">Chance: 0%</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="future-day" id="after-tmr">
+            <div class="forecast-day" id="fd-after-tmr">
+              <img
+                src="image-broken.svg"
+                id="weather-icon-after-tmr"
+                class="weather-icon"
+              />
+              <p><strong>Day After Tomorrow</strong></p>
+              <p>Date</p>
+            </div>
+            <div class="forecast-info" id="fi-after-tmr">
+              <div class="fi-temp">
+                <p><strong>Temperature</strong></p>
+                <p class="max-temp" id="max-temp-after-tmr">Max: 0°C</p>
+                <p class="min-temp" id="min-temp-after-tmr">Min: 0°C</p>
+              </div>
+              <div class="fi-rain">
+                <p><strong>Rain</strong></p>
+                <p class="rain-chance" id="rain-chance-after-tmr">Chance: 0%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
